@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://w.soundcloud.com/player/api.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Music Player</h1>
+        <div>
+            <textarea id="urlInput" placeholder="Paste SoundCloud URLs here, one per line"></textarea>
+            <button id="loadBtn">Load Songs</button>
+        </div>
+        <div id="playlist"></div>
+        <div class="embed-section">
+            <div id="player"></div>
+        </div>
+        <div class="controls">
+            <button id="playPauseBtn">Play</button>
+            <button id="nextBtn">Next</button>
+            <label>
+                <input type="checkbox" id="loopCheckbox"> Loop </input>
+            </label>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3b373f;
+    color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #4d474e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(99, 0, 138, 0.5);
+    height: 90vh;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    margin-bottom: 50px;
+}
+
+#urlInput {
+    width: 100%;
+    height: 100px;
+    margin-bottom: 10px;
+    background-color: #5c4972;
+    color: #f0f0f0;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+#loadBtn {
+    background-color: #ae00ff;
+    color: #f0f0f0;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#loadBtn:hover {
+    background-color: #d899f5;
+}
+
+#playlist {
+    margin-bottom: 20px;
+}
+
+.song {
+    cursor: pointer;
+    padding: 5px;
+    margin: 5px;
+    background-color: #5c4972;
+    border-radius: 5px;
+}
+
+.song:hover {
+    background-color: #5a5a5a;
+}
+
+.embed-section {
+    margin-top: 20px;
+}
+
+#player {
+    width: 100%;
+    height: 300px;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    background-color: #ae00ff;
+    color: #f0f0f0;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #d899f5;
+}
+
+label {
+    font-size: 16px;
+}
+
+#urlInput {
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    placeholder {
+        font: #f0f0f0;
+    }
+    height: 30px;
+    width: 400px;
+}
